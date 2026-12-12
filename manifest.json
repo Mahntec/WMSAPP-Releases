@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "channel": "stable",
-  "generatedAt": "2026-12-11T10:16:12Z",
+  "generatedAt": "2026-12-12T05:28:18Z",
   "native": {
     "version": "1.1.11",
     "versionCode": 1001011,
@@ -17,7 +17,7 @@
         "url": "https://github.com/Mahntec/WMSAPP-Releases/releases/download/v1.1.11/WMS-App-1.1.11-arm64-v8a.apk",
         "size": 16190712,
         "sha256": "ee93342c0336f620571ab5a573ab4873fb68ab4a8253efeaf1c494e36c116e73",
-        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdW9OL1dkS21pdm5WeFNkS054ZWM3dXhZT2U3cWx5ZFpoVkcrSlZjZkpCZWhhb1ZBUldoOEdCYVJ1cDA5cDdGVU5EZDVGQko3QzZwQmdBVFJMNHZycUZRVmdWTTdyTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg0MTczCWZpbGU6V01TLUFwcC0xLjEuMTEtYXJtNjQtdjhhLmFwawpvSlVHeGNIdHZpcFVLQ0xjTmViY2JWU1QvRThmeDdRQ1NiVGhuVGdCU0JGTFdudWJDd0FPbnBPMmNiK0pmcWZkblUvWHBrWFEwUnZhOU1xaUwwSnhEZz09Cg==",
+        "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdW9OL1dkS21pdmtiTUl3Q1J0TmhRVTBTQXVlWWNrTDFVRjI4M2oxMEFTU3B6NEpOZXdPQW1yOHRwMGRsL2RPLzFkZGlxZmhsU1ladndxS0VpdGx0Lzc0WTVKOUo4d1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUzMjk4CWZpbGU6V01TLUFwcC0xLjEuMTEtYXJtNjQtdjhhLmFwawp5N01lTksrR2FJbGJVYTNMak9wTitzL1ZVNlh2clNEL2JWdGhIeFFzbnVKMFRRYjE5U3d4UU9hOSsyVWU1TGREMC9FcGxoU3ZZU2RKdm9nL1Q4ZFRBUT09Cg==",
         "keyId": "OTA-2026-01"
       }
     ]
@@ -27,19 +27,19 @@
     "nativeVersions": []
   },
   "bundle": {
-    "id": "1.1.11-20261211101611",
+    "id": "1.1.11-20261212052816",
     "appVersion": "1.1.11",
-    "buildTimestamp": 1796984171,
+    "buildTimestamp": 1797053296,
     "requiresNative": {
       "min": "1.1.11",
       "max": ""
     },
-    "url": "https://github.com/Mahntec/WMSAPP-Releases/releases/download/v1.1.11/bundle-1.1.11-20261211101611.pack.gz",
-    "sizeGz": 3665950,
-    "sizeRaw": 11547348,
-    "sha256": "8559eceefc3a4208502b23d294642106eecb8686facd099e6807af3ac27b81f1",
-    "sha256Gz": "748bea701935e9b79eab6b563ee59080f3f33cd07068cf6cd3c06f9866007cd2",
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdW9OL1dkS21pdnZYWUJKei9iNkQrQlkzd1ZiQ1hNWnBQQnRzRDEyZFUrUFpYUjRTdXp5UFVRV3ZwaC9nWC9FRHEwM053eUNWa01DSXd2L3NRSDRGclU4VVBMYzFWN0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg0MTczCWZpbGU6YnVuZGxlLTEuMS4xMS0yMDI2MTIxMTEwMTYxMS5wYWNrCkhTQ24wK2hOZHJQTmhRSVdhOUtVbEJIY3U0S1c4Qmd5ZVAvRk52UGlKdzlJS0RuY1lGVWtUZXdUQ1pYQ2xGK2ZTQXF3cWwyckxaVWlaL2dXbWFoaENBPT0K",
+    "url": "https://github.com/Mahntec/WMSAPP-Releases/releases/download/v1.1.11/bundle-1.1.11-20261212052816.pack.gz",
+    "sizeGz": 3666795,
+    "sizeRaw": 11550719,
+    "sha256": "5847c53352e40793578640c6c0ab258646caab9d5fcc3ad98f47b687ce084c11",
+    "sha256Gz": "6ac021baebbe4877fcf886ee5dfa8503629c7906d544a2ae2a64fa595cdf88e0",
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdW9OL1dkS21pdmowSEhlRWN2a2EvVDNUYmNHTzlFdDZ5d3NWY28wUWhWYlVRbENwTi9POStaYldzaGxETUVSN0xZbThUZ0hQR0ZyeHlKOTZOb0gvK2VWZU96K3F4R3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUzMjk5CWZpbGU6YnVuZGxlLTEuMS4xMS0yMDI2MTIxMjA1MjgxNi5wYWNrCjFERXQxeGFDK1AwSDNVTHp2OElZT29Pd1BUcGNvUU5ZaXJLR0EwQkJVWDl4bWQ1S1VjRjMzbEZYU2FOTXEyM3FBNzgzYzhTaFNxbzF5bkNSQytRTUJ3PT0K",
     "keyId": "OTA-2026-01"
   }
 }
